@@ -1,0 +1,9 @@
+/* Paleta da Dra. Dani: marrom e nude das artes */
+:root {
+  --brand: #6e4a3a; --brand-strong: #5b3d30; --brand-deep: #452e24; --gold: #f2e2cf; --accent: #c39a74; --wine: #2b1c16; --wine-deep: #1d130f;
+  --bg-1: #fcfaf8; --bg-2: #f6f0ea; --bg-3: #ebe0d5; --bg-4: #5b3d30; --bg-5: #4b3227; --bg-6: #452e24; --bg-7: #2f201a;
+  --text: #281f1b; --text-muted: #5d514b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #eadccd; --line: #eee6dd;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
